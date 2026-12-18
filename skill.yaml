@@ -1,5 +1,5 @@
 name: "threads_analytics"
 title: "Threads 帳號分析"
-description: "為單一 Threads 帳號建立並營運分析空間：排程快照、截圖補流量來源、雙引擎判讀與每週報告；使用者想分析自己的 Threads 表現、流量來源或搜尋策略時使用。"
+description: "為單一 Threads 帳號建立並營運分析空間：排程快照、帳號層級流量來源與單篇長尾瀏覽判讀、每週報告；使用者想分析自己的 Threads 表現或流量來源時使用。"
 category: "Work and knowledge"
 include_in_prompt: false

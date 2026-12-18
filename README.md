@@ -1,8 +1,8 @@
 # threads-analytics
 
-版本：v0.1.4
+版本：v0.1.5
 
-一套給 Muse 助理用的 Threads 單帳號分析系統設計：把你的 Threads 數據變成一個會自己更新的分析空間，加上每週判讀報告。
+一套給 Muse 助理用的 Threads 單帳號分析系統設計：把你的 Threads 數據變成一個分析空間（空間本身不會自己更新，資料由排程每天抓進去；排程停了，空間就停在最後一次），加上每週判讀報告。
 
 ## 這是什麼
 
@@ -22,7 +22,7 @@
 
 把這個 repo 連結給你的 Muse 助理，請它照 `SKILL.md` 安裝；或自己 clone 後，把資料夾改名為 `threads_analytics`（須與 `skill.yaml` 的 name 一致）放進 Muse 的 custom-skills 資料夾，再請助理啟用。安裝時助理只問你時區、週報時間兩題（帳號直接用 Muse 已連的 Threads 帳號），其他用預設、之後需要時再問；首次拉取預設最近 30 天，全量你主動要求才做；基準數字全部用你自己的歷史數據計算並標口徑。
 
-給助理的規則：安裝和升級都讀發布版本的網址，不要讀 main。網址格式是 `https://raw.githubusercontent.com/spektralab-founder/spektralab-threads-monitor/v{版本}/SKILL.md`（`{版本}` 換成發布版號，例如 `0.1.4`；同版的其他檔案把路徑尾端換掉即可）。看到新版先告訴使用者改了什麼（讀該版的 `CHANGELOG.md`），由使用者決定要不要升級，不要自己更新。
+給助理的規則：安裝和升級都讀發布版本的網址，不要讀 main。網址格式是 `https://raw.githubusercontent.com/spektralab-founder/spektralab-threads-monitor/v{版本}/SKILL.md`（`{版本}` 換成發布版號，例如 `0.1.5`；同版的其他檔案把路徑尾端換掉即可）。看到新版先告訴使用者改了什麼（讀該版的 `CHANGELOG.md`），由使用者決定要不要升級，不要自己更新。
 
 ## 限制（先講清）
 
